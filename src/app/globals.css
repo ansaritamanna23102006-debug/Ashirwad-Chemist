@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: var(--font-poppins), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  --color-primary: #0F172A;
+  --color-primary-hover: #1E293B;
+  --color-secondary: #14B8A6;
+  --color-secondary-hover: #0F766E;
+  --color-accent: #22C55E;
+  --color-accent-hover: #16A34A;
+  --color-light-surface: #F8FAFC;
+  --color-muted: #64748B;
+}
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #0F172A;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Premium Visual Utilities */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 184, 166, 0.08);
+}
+
+.premium-shadow {
+  box-shadow: 0 10px 30px -10px rgba(15, 184, 166, 0.08);
+}
+
+.premium-shadow-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-shadow-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(15, 184, 166, 0.15);
+  border-color: rgba(20, 184, 166, 0.3);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #0F172A 0%, #14B8A6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-teal-green {
+  background: linear-gradient(135deg, #14B8A6 0%, #22C55E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Healthcare Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #14B8A6;
+}
