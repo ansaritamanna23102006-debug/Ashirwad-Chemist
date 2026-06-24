@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://ashirvadmedical.com/sitemap.xml",
+    sitemap: "https://ashirvadchemist.com/sitemap.xml",
   };
 }

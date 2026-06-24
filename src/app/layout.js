@@ -19,19 +19,19 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Ashirvad Medical | Premium Pharmacy & Wellness Store",
+  title: "Ashirvad Chemist | Premium Pharmacy & Wellness Store",
   description: "Providing genuine prescription medicines, daily health essentials, diabetes care, and trusted wellness products. Your partner in health and wellness.",
-  keywords: "Ashirvad Medical, premium pharmacy, medical store, genuine medicines, wellness products, healthcare essentials, diabetes care, BP monitoring, health and wellness",
-  authors: [{ name: "Ashirvad Medical" }],
-  creator: "Ashirvad Medical",
+  keywords: "Ashirvad Chemist, premium pharmacy, medical store, genuine medicines, wellness products, healthcare essentials, diabetes care, BP monitoring, health and wellness",
+  authors: [{ name: "Ashirvad Chemist" }],
+  creator: "Ashirvad Chemist",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Ashirvad Medical - Your Trusted Partner in Health & Wellness",
+    title: "Ashirvad Chemist - Your Trusted Partner in Health & Wellness",
     description: "Premium healthcare essentials, genuine prescription medicines, and family wellness products. Fast availability and trusted support.",
-    url: "https://ashirvadmedical.com",
-    siteName: "Ashirvad Medical",
+    url: "https://ashirvadchemist.com",
+    siteName: "Ashirvad Chemist",
     locale: "en_US",
     type: "website",
   },
@@ -44,11 +44,11 @@ export const metadata = {
 const pharmacySchema = {
   "@context": "https://schema.org",
   "@type": "Pharmacy",
-  "name": "Ashirvad Medical",
-  "description": "Ashirvad Medical is a premium medical store and pharmacy, offering genuine medicines, wellness products, and healthcare essentials.",
+  "name": "Ashirvad Chemist",
+  "description": "Ashirvad Chemist is a premium medical store and pharmacy, offering genuine medicines, wellness products, and healthcare essentials.",
   "telephone": "+91-7822867278",
   "email": "ashirvad@gmail.com",
-  "url": "https://ashirvadmedical.com",
+  "url": "https://ashirvadchemist.com",
   "priceRange": "$$",
   "openingHoursSpecification": [
     {

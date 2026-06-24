@@ -14,7 +14,7 @@ export default function FloatingActions() {
         transition={{ type: 'spring', stiffness: 260, damping: 20, delay: 1.2 }}
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.95 }}
-        href="https://wa.me/917822867278?text=Hello%20Ashirvad%20Medical%2C%20I%20would%20like%20to%20inquire%20about%20medicine%20availability."
+        href="https://wa.me/917822867278?text=Hello%20Ashirvad%20Chemist%2C%20I%20would%20like%20to%20inquire%20about%20medicine%20availability."
         target="_blank"
         rel="noopener noreferrer"
         className="flex h-14 w-14 items-center justify-center rounded-full bg-[#22C55E] text-white shadow-lg shadow-emerald-500/20 hover:bg-[#16A34A] transition-colors relative"
@@ -33,7 +33,7 @@ export default function FloatingActions() {
         whileTap={{ scale: 0.95 }}
         href="tel:+917822867278"
         className="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/20 hover:bg-primary-hover transition-colors border border-white/10"
-        aria-label="Call Ashirvad Medical"
+        aria-label="Call Ashirvad Chemist"
       >
         <Phone className="h-6 w-6 fill-white text-primary" />
       </motion.a>

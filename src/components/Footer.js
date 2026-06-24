@@ -76,7 +76,7 @@ export default function Footer() {
               </div>
               <div className="leading-tight">
                 <span className="block text-lg font-extrabold text-white font-heading tracking-tight leading-none">
-                  Ashirvad <span className="text-secondary">Medical</span>
+                  Ashirvad <span className="text-secondary">Chemist</span>
                 </span>
                 <span className="text-[10px] text-slate-500 tracking-widest uppercase">Premium Pharmacy</span>
               </div>
@@ -167,7 +167,7 @@ export default function Footer() {
                   <MapPin className="h-3.5 w-3.5 text-secondary" />
                 </div>
                 <p className="text-sm leading-relaxed pt-0.5">
-                  Ashirvad Medical Store,<br />
+                  Ashirvad Chemist Store,<br />
                   Near Noor Clinic, Ambernath, Maharashtra
                 </p>
               </li>
@@ -215,7 +215,7 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
-          <p>&copy; {currentYear} <span className="text-slate-400 font-semibold">Ashirvad Medical</span>. All rights reserved.</p>
+          <p>&copy; {currentYear} <span className="text-slate-400 font-semibold">Ashirvad Chemist</span>. All rights reserved.</p>
           <p className="flex items-center gap-1.5 font-medium">
             <HeartPulse className="h-3.5 w-3.5 text-accent" />
             <span>Your Trusted Partner in Health & Wellness</span>

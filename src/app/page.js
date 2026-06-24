@@ -46,15 +46,15 @@ const WHY_CHOOSE_US_DATA = [
 ];
 
 const TESTIMONIALS_DATA = [
-  { name: "Rajesh K. Sharma", text: "Finding genuine medications for my father's heart condition is always stress-free at Ashirvad Medical. Their staff is extremely professional, and they verify prescription dosages carefully.", role: "Chronic Care Patient Son", rating: 5 },
-  { name: "Dr. Anjali Patil", text: "As a practicing physician, I highly recommend Ashirvad Medical to my patients. Their inventory of diabetes care monitors and vital medicines is consistently authentic and properly stored.", role: "General Practitioner", rating: 5 },
+  { name: "Rajesh K. Sharma", text: "Finding genuine medications for my father's heart condition is always stress-free at Ashirvad Chemist. Their staff is extremely professional, and they verify prescription dosages carefully.", role: "Chronic Care Patient Son", rating: 5 },
+  { name: "Dr. Anjali Patil", text: "As a practicing physician, I highly recommend Ashirvad Chemist to my patients. Their inventory of diabetes care monitors and vital medicines is consistently authentic and properly stored.", role: "General Practitioner", rating: 5 },
   { name: "Amit S. Viswakarma", text: "Their fast response on WhatsApp has saved me multiple times. I just send a photo of the prescription, and they keep the medicines packed for quick pick-up. Exceptional service!", role: "Regular Customer", rating: 5 },
   { name: "Meera R. Joshi", text: "I regularly buy baby care products and multivitamin supplements from here. The store layout is premium, clean, and the staff guides me through top-rated brands with patience.", role: "Family Wellness Client", rating: 5 }
 ];
 
 const FAQS_DATA = [
   { q: "Do you deliver medicines directly to homes?", a: "Yes! We offer fast delivery of healthcare products and genuine medicines to surrounding areas. Just contact us via WhatsApp (+91 78228 67278) or call directly to check delivery schedules for your location." },
-  { q: "Are all products at Ashirvad Medical genuine?", a: "Absolutely. We procure our entire inventory directly from authorized distributor partners and certified manufacturers. Every medicine undergoes strict batch checking and expires-verifications." },
+  { q: "Are all products at Ashirvad Chemist genuine?", a: "Absolutely. We procure our entire inventory directly from authorized distributor partners and certified manufacturers. Every medicine undergoes strict batch checking and expires-verifications." },
   { q: "Do I need a prescription to buy medicines?", a: "For Schedule H, Schedule X, and other critical prescription drugs, a valid medical prescription from a registered medical practitioner is legally mandatory. OTC medicines, general wellness, and everyday healthcare accessories can be purchased without a prescription." },
   { q: "What are your store operating hours?", a: "We are open 7 days a week, including Sundays and public holidays, from 8:00 AM to 11:00 PM, ensuring you always have access to essential health coverage." },
   { q: "Do you stock specialized diabetes and cardiac care items?", a: "Yes, we maintain a dedicated supply of diabetes care supplies (glucometers, test strips, insulin syringe pens) and cardiovascular diagnostic kits from global trusted brands like Accu-Chek, OneTouch, and Omron." }
@@ -411,7 +411,7 @@ export default function HomePage() {
               className="lg:col-span-7 space-y-6 md:space-y-8"
             >
               <div className="space-y-3">
-                <span className="text-xs font-bold text-secondary tracking-widest uppercase block">About Ashirvad Medical</span>
+                <span className="text-xs font-bold text-secondary tracking-widest uppercase block">About Ashirvad Chemist</span>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-primary font-heading tracking-tight leading-tight">
                   Your Neighbourhood Pharmacy, <br />
                   Elevated to Modern Standards
@@ -419,7 +419,7 @@ export default function HomePage() {
               </div>
 
               <p className="text-sm text-slate-500 leading-relaxed font-medium">
-                Ashirvad Medical has been built as a modern pharmacy startup model, focused strictly on medication authenticity, proper storage conditions (cold chain stability), and seamless patient-pharmacist interactions.
+                Ashirvad Chemist has been built as a modern pharmacy startup model, focused strictly on medication authenticity, proper storage conditions (cold chain stability), and seamless patient-pharmacist interactions.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -630,7 +630,7 @@ export default function HomePage() {
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
             <span className="text-xs font-bold text-secondary tracking-widest uppercase block">Our Standard of Trust</span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-primary font-heading tracking-tight">
-              Why Choose Ashirvad Medical?
+              Why Choose Ashirvad Chemist?
             </h2>
             <p className="text-sm text-slate-500 leading-relaxed font-medium">
               We stand apart from local retail stores. We manage a regulated, premium pharmaceutical distribution ecosystem designed to inspire trust.
@@ -998,14 +998,14 @@ export default function HomePage() {
           <div className="rounded-3xl border border-secondary/15 shadow-lg overflow-hidden bg-white p-3 aspect-[16/7] min-h-[300px] flex">
             {/* Leaflet/Google iframe representation mapping Ambernath West Complex */}
             <iframe
-              src="https://www.google.com/maps/embed?pb=!11m18!1m12!1m3!1d3768.966453535923!2d73.19098737525381!3d19.196641887002016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be795a94747ebc7%3A0xe54c15383569c70b!2sAmbernath%20West%20Station%20Complex!5e0!3m2!1sen!2sin!4v1718529000000!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.625!2d73.1968167!3d19.2132454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7939b7f0cb639%3A0xe41342c2a4b7a57a!2sAshirvad%20Chemist!5e0!3m2!1sen!2sin!4v1718529000000!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0, borderRadius: '1.25rem' }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Ashirvad Medical location map"
+              title="Ashirvad Chemist location map"
             />
           </div>
         </div>

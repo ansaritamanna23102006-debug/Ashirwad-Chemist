@@ -88,7 +88,7 @@ export default function Navbar() {
               </div>
               <div>
                 <span className="text-xl font-bold font-heading text-primary tracking-tight flex items-center gap-1">
-                  Ashirvad <span className="text-secondary">Medical</span>
+                  Ashirvad <span className="text-secondary">Chemist</span>
                 </span>
                 <span className="block text-[10px] text-muted font-bold tracking-wider uppercase -mt-1">
                   Premium Pharmacy
@@ -173,7 +173,7 @@ export default function Navbar() {
                       <Pill className="h-4.5 w-4.5 rotate-45" />
                     </div>
                     <span className="text-lg font-bold font-heading text-primary">
-                      Ashirvad <span className="text-secondary">Medical</span>
+                      Ashirvad <span className="text-secondary">Chemist</span>
                     </span>
                   </a>
                   <button
@@ -217,7 +217,7 @@ export default function Navbar() {
                   <span>Call +91 78228 67278</span>
                 </a>
                 <p className="text-center text-xs text-slate-400 mt-4 font-medium">
-                  © Ashirvad Medical. All rights reserved.
+                  © Ashirvad Chemist. All rights reserved.
                 </p>
               </div>
             </motion.div>
